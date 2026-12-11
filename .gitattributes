@@ -1,0 +1,7 @@
+* text=auto
+*.cs text eol=lf
+*.csproj text eol=lf
+*.cpp text eol=lf
+*.hpp text eol=lf
+*.vb text eol=lf
+*.png binary

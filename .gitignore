@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# .NET and CMake generated files
+[Bb]in/
+[Oo]bj/
+out/
+build/
+_build/
+b-demo/
+CMakeFiles/
+CMakeCache.txt
+*.vcxproj.user
+
+# Logs and compiled packages
+*.log
+*.nupkg
