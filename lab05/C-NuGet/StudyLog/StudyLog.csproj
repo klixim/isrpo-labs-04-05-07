@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <PackageId>Isrpo.Lab05.StudyLog.20261211</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>ISRPO Lab 05</Authors>
+    <Company>ISRPO Lab 05</Company>
+    <Description>Formats study progress and results in a consistent log format.</Description>
+    <PackageReadmeFile>PACKAGE.md</PackageReadmeFile>
+    <Nullable>enable</Nullable>
+    <LangVersion>8.0</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="PACKAGE.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>
