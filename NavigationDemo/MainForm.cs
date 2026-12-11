@@ -2,7 +2,7 @@ namespace NavigationDemo;
 
 internal sealed class MainForm : Form
 {
-    private const string OpenText = "О программе";
+    private const string OpenText = "Сведения";
 
     public MainForm()
     {
