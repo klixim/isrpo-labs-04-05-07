@@ -2,7 +2,9 @@ namespace NavigationDemo;
 
 internal sealed class MainForm : Form
 {
-    private const string OpenText = "О программе";
+    private const string OpenText = "Открыть сведения";
+    private int opened;
+    private readonly Label counter = new() { AutoSize = true, Location = new Point(24, 93), Text = "Открытий: 0" };
 
     public MainForm()
     {
@@ -33,11 +35,12 @@ internal sealed class MainForm : Form
         };
         open.Click += (_, _) => OpenDetails();
         AcceptButton = open;
-        Controls.AddRange([heading, description, open]);
+        Controls.AddRange([heading, description, counter, open]);
     }
 
     private void OpenDetails()
     {
+        counter.Text = $"Открытий: {++opened}";
         using var details = new DetailsForm();
         details.ShowDialog(this);
     }
