@@ -14,7 +14,7 @@ internal sealed class DetailsForm : Form
 
         var text = new Label
         {
-            Text = "Переход между формами выполнен.",
+            Text = "Справка по переходу между формами.",
             AutoSize = true,
             Location = new Point(24, 30)
         };
